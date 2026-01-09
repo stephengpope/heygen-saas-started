@@ -10,9 +10,9 @@ export function Hero() {
           {/* Left side - Content */}
           <div className="space-y-8">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">
-              Build your next{' '}
-              <span className="text-primary">great idea</span>{' '}
-              faster than ever
+              Easily Create{' '}
+              <span className="text-primary">AI Videos</span>{' '}
+              For Social Media
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-lg">
               The modern platform for building scalable applications.
